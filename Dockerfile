@@ -489,9 +489,9 @@ RUN /usr/local/bin/apt-install-robust.sh \
 #    gunzip -f rockyou.txt.gz || true
 
 # Setup VNC and remote access
-RUN mkdir -p /root/.vnc && \
-    echo "kali" | vncpasswd -f > /root/.vnc/passwd && \
-    chmod 600 /root/.vnc/passwd
+#RUN mkdir -p /root/.vnc && \
+#    echo "kali" | vncpasswd -f > /root/.vnc/passwd && \
+#    chmod 600 /root/.vnc/passwd
 
 # Create working directory
 WORKDIR /app
