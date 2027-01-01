@@ -26,7 +26,7 @@ if [ $# -eq 0 ]; then
 fi
 
 # Refresh index once to reduce repeated updates
-apt-get update -y || true
+# apt-get update -y || true
 
 SKIPPED=()
 INSTALLED=()
@@ -43,6 +43,8 @@ for pkg in "$@"; do
     # try to fix broken deps and continue
     apt-get -f install -y || true
     dpkg --configure -a || true
+    apt autoremove || true
+    apt --fix-broken install || true
   fi
 done
 
