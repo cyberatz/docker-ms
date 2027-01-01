@@ -209,27 +209,27 @@ RUN /usr/local/bin/apt-install-robust.sh \
     hash-identifier
 
 # Wireless security tools
-RUN /usr/local/bin/apt-install-robust.sh \
-    aircrack-ng \
-    wifite \
-    reaver \
-    pixiewps \
-    bully \
-    cowpatty \
-    pyrit \
-    kismet \
-    kismet-plugins \
-    hostapd \
-    dnsmasq \
-    hcxdumptool \
-    hcxtools \
-    wifiite2 \
-    airgeddon \
-    fluxion \
-    linssid \
-    wavemon \
-    macchanger \
-    spooftooph
+#RUN /usr/local/bin/apt-install-robust.sh \
+#    aircrack-ng \
+#    wifite \
+#    reaver \
+#    pixiewps \
+#    bully \
+#    cowpatty \
+#    pyrit \
+#    kismet \
+#    kismet-plugins \
+#    hostapd \
+#    dnsmasq \
+#    hcxdumptool \
+#    hcxtools \
+#    wifiite2 \
+#    airgeddon \
+#    fluxion \
+#    linssid \
+#    wavemon \
+#    macchanger \
+#    spooftooph
 
 # Forensics & steganography
 RUN /usr/local/bin/apt-install-robust.sh \
@@ -363,36 +363,36 @@ RUN /usr/local/bin/apt-install-robust.sh \
     dbpwaudit
 
 # VOIP tools
-RUN /usr/local/bin/apt-install-robust.sh \
-    enumiax \
-    iaxflood \
-    inviteflood \
-    protos-sip \
-    rtpbreak \
-    rtpinsertsound \
-    rtpmixsound \
-    sctpscan \
-    siparmyknife \
-    sipp \
-    sipvicious \
-    svcrack \
-    svcrash \
-    svmap \
-    svreport \
-    svwar
+#RUN /usr/local/bin/apt-install-robust.sh \
+#    enumiax \
+#    iaxflood \
+#    inviteflood \
+#    protos-sip \
+#    rtpbreak \
+#    rtpinsertsound \
+#    rtpmixsound \
+#    sctpscan \
+#    siparmyknife \
+#    sipp \
+#    sipvicious \
+#    svcrack \
+#    svcrash \
+#    svmap \
+#    svreport \
+#    svwar
 
 # Hardware hacking
-RUN /usr/local/bin/apt-install-robust.sh \
-    arduino \
-    dfu-util \
-    minicom \
-    openocd \
-    screen \
-    flashrom \
-    ft232r-bitbang \
-    galosh \
-    glasgow \
-    urjtag
+#RUN /usr/local/bin/apt-install-robust.sh \
+#    arduino \
+#    dfu-util \
+#    minicom \
+#    openocd \
+#    screen \
+#    flashrom \
+#    ft232r-bitbang \
+#    galosh \
+#    glasgow \
+#    urjtag
 
 # SDR
 RUN /usr/local/bin/apt-install-robust.sh \
@@ -481,10 +481,10 @@ RUN /usr/local/bin/apt-install-robust.sh \
     rockyou || true
 
 # Attempt rockyou download (best-effort)
-RUN mkdir -p /usr/share/wordlists && \
-    cd /usr/share/wordlists && \
-    wget -O rockyou.txt.gz https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt || true && \
-    gunzip -f rockyou.txt.gz || true
+#RUN mkdir -p /usr/share/wordlists && \
+#    cd /usr/share/wordlists && \
+#    wget -O rockyou.txt.gz https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt || true && \
+#    gunzip -f rockyou.txt.gz || true
 
 # Setup VNC and remote access
 RUN mkdir -p /root/.vnc && \
